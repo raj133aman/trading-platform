@@ -1,0 +1,22 @@
+import pandas as pd
+
+# Define the columns
+columns = ['symbol', 'name', 'sector', 'industry', 'market_cap_mil', 'exchange', 'currency']
+
+# Example: Load from the last comprehensive CSV (if it existed)
+# For this script, let's assume you have the data in a DataFrame already
+# If not, you can paste the data here or load from a backup
+
+data = [
+    # Example row (replace with your actual data or load from backup)
+    ['HSBA', 'HSBC Holdings PLC', 'Financial Services', 'Banks', 120000, 'LSE', 'GBP'],
+    ['SHEL', 'Shell PLC', 'Energy', 'Oil & Gas', 180000, 'LSE', 'GBP'],
+    # ... (add all your companies here)
+]
+
+df = pd.DataFrame(data, columns=columns)
+
+# Save to Excel
+excel_path = 'lse_companies.xlsx'
+df.to_excel(excel_path, index=False)
+print(f"Excel file created: {excel_path}") 

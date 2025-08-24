@@ -1,0 +1,79 @@
+symbol,name,sector,industry,market_cap_mil,exchange,currency
+AAL,ANGLO AMERICAN PLC ORD USD0.549,Basic Materials,Other Industrial Metals & Mining,24421,LSE,GBp
+ABF,ASSOCIATED BRITISH FOODS PLC OR,Consumer Defensive,Packaged Foods,14843,LSE,GBp
+ADM,ADMIRAL GROUP PLC ORD 0.1P,Financial Services,Insurance - Property & Casualty,10007,LSE,GBp
+AHT,ASHTEAD GROUP PLC ORD 10P,Industrials,Rental & Leasing Services,20991,LSE,GBp
+ANTO,ANTOFAGASTA PLC ORD 5P,Basic Materials,Copper,18701,LSE,GBp
+AUTO,AUTO TRADER GROUP PLC ORD 1P,Communication Services,Internet Content & Information,7152,LSE,GBp
+BARC,BARCLAYS PLC ORD 25P,Financial Services,Banks - Diversified,48569,LSE,GBp
+BATS,BRITISH AMERICAN TOBACCO PLC OR,Consumer Defensive,Tobacco,81092,LSE,GBp
+BKG,BERKELEY GROUP HOLDINGS (THE) P,Consumer Cyclical,Residential Construction,3622,LSE,GBp
+BLND,BRITISH LAND COMPANY PLC ORD 25,Real Estate,REIT - Diversified,3630,LSE,GBp
+BME,B&M EUROPEAN VALUE RETAIL S.A. ,Consumer Defensive,Discount Stores,2750,LSE,GBp
+BNZL,BUNZL PLC ORD 32 1/7P,Consumer Defensive,Food Distribution,7622,LSE,GBp
+BRBY,BURBERRY GROUP PLC ORD 0.05P,Consumer Cyclical,Luxury Goods,4536,LSE,GBp
+BT-A,BT GROUP PLC ORD 5P,Communication Services,Telecom Services,19158,LSE,GBp
+CCH,COCA-COLA HBC AG ORD CHF6.70 C,Consumer Defensive,Beverages - Non-Alcoholic,14656,LSE,GBp
+CCL,CARNIVAL PLC ORD USD 1.66,Consumer Cyclical,Travel Services,26751,LSE,GBp
+CNA,CENTRICA PLC ORD 6 14/81P,Utilities,Utilities - Independent Power Producers,7643,LSE,GBp
+CPG,COMPASS GROUP PLC ORD 11 1/20P,Consumer Cyclical,Restaurants,43158,LSE,GBp
+CRDA,CRODA INTERNATIONAL PLC ORD 10.,Basic Materials,Specialty Chemicals,4271,LSE,GBp
+CRH,CRH PLC ORD EUR 0.32 (DI),Basic Materials,Building Materials,47754,LSE,GBp
+DCC,DCC PLC ORD EUR0.25 (CDI),Energy,Oil & Gas Refining & Marketing,4745,LSE,GBp
+DGE,DIAGEO PLC ORD 28 101/108P,Consumer Defensive,Beverages - Wineries & Distilleries,43290,LSE,GBp
+DPLM,DIPLOMA PLC ORD 5P,Industrials,Industrial Distribution,6623,LSE,GBp
+DRX,DRAX GROUP PLC ORD 11 16/29P,Utilities,Utilities - Renewable,2412,LSE,GBp
+ENT,ENTAIN PLC ORD EUR0.01,Consumer Cyclical,Gambling,6014,LSE,GBp
+EXPN,EXPERIAN PLC ORD USD0.10,Industrials,Consulting Services,35701,LSE,GBp
+FERG,FERGUSON ENTERPRISES INC. COM S,Industrials,Industrial Distribution,33414,LSE,GBp
+FLTR,FLUTTER ENTERTAINMENT PLC ORD E,Consumer Cyclical,Gambling,37586,LSE,GBp
+FRES,FRESNILLO PLC ORD USD0.50,Basic Materials,Other Precious Metals & Mining,11016,LSE,GBp
+GLEN,GLENCORE PLC ORD USD0.01,Basic Materials,Other Industrial Metals & Mining,37481,LSE,GBp
+GSK,GSK PLC ORD 31 1/4P,Healthcare,Drug Manufacturers - General,58794,LSE,GBp
+HLMA,HALMA PLC ORD 10P,Industrials,Conglomerates,12229,LSE,GBp
+HSBA,HSBC HOLDINGS PLC ORD $0.50 UK,Financial Services,Banks - Diversified,160499,LSE,GBp
+HSX,HISCOX LTD ORD 6.5P (DI),Financial Services,Insurance - Property & Casualty,4209,LSE,GBp
+IAG,INTERNATIONAL CONSOLIDATED AIRL,Industrials,Airlines,17239,LSE,GBp
+IHG,INTERCONTINENTAL HOTELS GROUP P,Consumer Cyclical,Lodging,13717,LSE,GBp
+III,"""3i Group Plc""",Financial Services,Asset Management,40596,LSE,GBp
+IMB,IMPERIAL BRANDS PLC ORD 10P,Consumer Defensive,Tobacco,23533,LSE,GBp
+INF,INFORMA PLC ORD 0.1P,Communication Services,Publishing,10881,LSE,GBp
+INPP,"""International Public Partnersh",Financial Services,Asset Management,2219,LSE,GBp
+INVP,INVESTEC PLC ORD GBP0.0002,Financial Services,Capital Markets,3574,LSE,GBp
+ITRK,INTERTEK GROUP PLC ORD 1P,Industrials,Specialty Business Services,7753,LSE,GBp
+ITV,ITV PLC ORD 10P,Communication Services,Broadcasting,3110,LSE,GBp
+JMAT,JOHNSON MATTHEY PLC ORD 110 49/,Basic Materials,Specialty Chemicals,3141,LSE,GBp
+KGF,KINGFISHER PLC ORD 15 5/7P,Consumer Cyclical,Home Improvement Retail,5018,LSE,GBp
+LAND,LAND SECURITIES GROUP PLC ORD 1,Real Estate,REIT - Diversified,4458,LSE,GBp
+LGEN,LEGAL & GENERAL GROUP PLC ORD 2,Financial Services,Asset Management,14295,LSE,GBp
+LLOY,LLOYDS BANKING GROUP PLC ORD 10,Financial Services,Banks - Regional,45476,LSE,GBp
+LSEG,LONDON STOCK EXCHANGE GROUP PLC,Financial Services,Financial Data & Stock Exchanges,57267,LSE,GBp
+MNG,M&G PLC,Financial Services,Asset Management,6102,LSE,GBp
+MRO,MELROSE INDUSTRIES PLC ORD GBP0,Industrials,Specialty Industrial Machinery,6783,LSE,GBp
+MKS,MARKS AND SPENCER GROUP PLC ORD,Consumer Cyclical,Department Stores,6930,LSE,GBp
+MNDI,MONDI PLC ORD EUR 0.22,Basic Materials,Paper & Paper Products,5330,LSE,GBp
+NXT,NEXT PLC ORD 10P,Consumer Cyclical,Apparel Retail,14251,LSE,GBp
+OCDO,OCADO GROUP PLC ORD 2P,Consumer Defensive,Grocery Stores,2004,LSE,GBp
+PHNX,PHOENIX GROUP HOLDINGS PLC ORD ,Financial Services,Insurance - Life,6466,LSE,GBp
+PRU,PRUDENTIAL PLC ORD 5P,Financial Services,Insurance - Life,23730,LSE,GBp
+PSN,PERSIMMON PLC ORD 10P,Consumer Cyclical,Residential Construction,3957,LSE,GBp
+PSON,PEARSON PLC ORD 25P,Communication Services,Publishing,6975,LSE,GBp
+REL,RELX PLC ORD 14 51/116P,Industrials,Specialty Business Services,73075,LSE,GBp
+RMV,RIGHTMOVE PLC ORD 0.1P,Communication Services,Internet Content & Information,6042,LSE,GBp
+RTO,RENTOKIL INITIAL PLC ORD 1P,Industrials,Specialty Business Services,8831,LSE,GBp
+SBRY,SAINSBURY (J) PLC ORD 28 4/7P,Consumer Defensive,Grocery Stores,6434,LSE,GBp
+SDR,SCHRODERS PLC ORD 20P,Financial Services,Asset Management,6008,LSE,GBp
+SGE,THE SAGE GROUP PLC ORD 1 4/77P,Technology,Software - Application,11757,LSE,GBp
+SGRO,SEGRO PLC ORD 10P,Real Estate,REIT - Industrial,9057,LSE,GBp
+SMIN,SMITHS GROUP PLC ORD 37.5P,Industrials,Specialty Industrial Machinery,7581,LSE,GBp
+SMT,"""Scottish Mortgage Investment T",,,12359,LSE,GBp
+SPX,SPIRAX GROUP PLC ORD 26 12/13P,Industrials,Specialty Industrial Machinery,4669,LSE,GBp
+SSE,SSE PLC ORD 50P,Utilities,Utilities - Diversified,20550,LSE,GBp
+STAN,STANDARD CHARTERED PLC ORD USD0,Financial Services,Banks - Diversified,29720,LSE,GBp
+STJ,ST. JAMES'S PLACE PLC ORD 15P,Financial Services,Asset Management,6490,LSE,GBp
+SVT,SEVERN TRENT PLC ORD 97 17/19P,Utilities,Utilities - Regulated Water,8090,LSE,GBp
+TSCO,TESCO PLC ORD 6 1/3P,Consumer Defensive,Grocery Stores,26521,LSE,GBp
+ULVR,UNILEVER PLC ORD 3 1/9P,Consumer Defensive,Household & Personal Products,111016,LSE,GBp
+VOD,VODAFONE GROUP PLC ORD USD0.20 ,Communication Services,Telecom Services,19939,LSE,GBp
+WTB,WHITBREAD PLC ORD 76 122/153P,Consumer Cyclical,Lodging,5366,LSE,GBp
+WPP,WPP PLC ORD 10P,Communication Services,Advertising Agencies,5654,LSE,GBp

@@ -1,0 +1,1 @@
+# EducateTrade Simulator Django Project 

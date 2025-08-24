@@ -1,0 +1,17 @@
+{
+  "short_name": "EducateTrade",
+  "name": "EducateTrade Simulator",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#2563eb",
+  "background_color": "#ffffff",
+  "description": "Educational Trading Platform for Students and Learners"
+} 
